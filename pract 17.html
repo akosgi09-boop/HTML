@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HTML Table Example</title>
+
+<style>
+    body{
+        font-family: Arial, Times New Roman;
+        padding:20px;
+        background-color:#f4f4f4;
+    }
+
+    table{
+        width:80%;
+        border-collapse: collapse;
+        margin:auto;
+        background:white;
+    }
+
+    th, td{
+        border:1px solid #333;
+        padding:12px;
+        text-align:center;
+    }
+
+    th{
+        background-color:#4CAF50;
+        color:white;
+    }
+
+    tr:nth-child(even){
+        background-color:#f2f2f2;
+    }
+
+    tr:hover{
+        background-color:#ddd;
+    }
+
+    caption{
+        font-size:22px;
+        margin-bottom:10px;
+        font-weight:bold;
+    }
+</style>
+</head>
+
+<body>
+
+<table>
+    <caption>Student Information Table</caption>
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>City</th>
+    </tr>
+
+    <tr>
+        <td>101</td>
+        <td>Ayesha Kosgi</td>
+        <td>Information Technology</td>
+        <td>Thane</td>
+    </tr>
+
+    <tr>
+        <td>102</td>
+        <td>Sarah</td>
+        <td>IT</td>
+        <td>Massachusetts</td>
+    </tr>
+
+    <tr>
+        <td>103</td>
+        <td>Ryan</td>
+        <td>Engineering</td>
+        <td>Nashville</td>
+    </tr>
+
+    <tr>
+        <td>104</td>
+        <td>Lauren</td>
+        <td>BCA</td>
+        <td>Troy</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
