@@ -1,0 +1,208 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayesha Kosgi | IF3K | Roll No. 2513</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #f8eaff, #e8f3ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 950px;
+            max-width: 100%;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 25px;
+            padding: 35px;
+            box-shadow: 0 20px 60px rgba(80, 70, 130, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #eee5ff;
+            color: #7658c7;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 48px;
+            background: linear-gradient(90deg, #7657e8, #df5ca7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .info {
+            color: #707486;
+            font-size: 17px;
+        }
+
+        .video-box {
+            background: #151827;
+            padding: 8px;
+            border-radius: 22px;
+            box-shadow: 0 15px 40px rgba(30, 30, 60, 0.25);
+        }
+
+        video {
+            width: 100%;
+            display: block;
+            aspect-ratio: 16 / 9;
+            border-radius: 16px;
+            background: black;
+        }
+
+        .instruction {
+            text-align: center;
+            color: #777b8c;
+            margin: 18px 0 25px;
+            font-size: 14px;
+        }
+
+        .details {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .card {
+            flex: 1;
+            background: linear-gradient(135deg, #ffffff, #f6f1ff);
+            border: 1px solid #eee8fa;
+            border-radius: 18px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .card small {
+            display: block;
+            color: #999bab;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 7px;
+        }
+
+        .card strong {
+            color: #35394c;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            color: #a0a2ad;
+            font-size: 12px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 22px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .details {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="badge">VIDEO STREAMING</div>
+
+            <h1>Ayesha Kosgi</h1>
+
+            <p class="info">
+                IF3K &nbsp; • &nbsp; Roll No. 2513
+            </p>
+        </div>
+
+
+        <div class="video-box">
+
+            <!-- Embedded Video -->
+            <video controls preload="metadata">
+
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4">
+
+                Your browser does not support HTML5 video.
+
+            </video>
+
+        </div>
+
+
+        <p class="instruction">
+            ▶ Use the video controls to play, pause, adjust volume or enter fullscreen.
+        </p>
+
+
+        <div class="details">
+
+            <div class="card">
+                <small>Student</small>
+                <strong>Ayesha Kosgi</strong>
+            </div>
+
+            <div class="card">
+                <small>Class</small>
+                <strong>IF3K</strong>
+            </div>
+
+            <div class="card">
+                <small>Roll Number</small>
+                <strong>2513</strong>
+            </div>
+
+        </div>
+
+
+        <footer>
+            Embedded Video Streaming • HTML5
+        </footer>
+
+    </div>
+
+</body>
+</html>
+```
