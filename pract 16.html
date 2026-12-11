@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Background Properties Demo</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* 1. Background Color */
+    .bg-color{
+        background-color: lightblue;
+        padding:40px;
+    }
+
+    /* 2. Background Image + Repeat */
+    .bg-image{
+        background-image: url("https://picsum.photos/300/200");
+        background-repeat: repeat;
+        color:white;
+        padding:40px;
+    }
+
+    /* 3. Background Position + No Repeat */
+    .bg-position{
+        background-image: url("https://picsum.photos/400/250");
+        background-repeat: no-repeat;
+        background-position: right top;
+        background-color:#eee;
+        padding:40px;
+        height:200px;
+    }
+
+    /* 4. Background Size (Cover) */
+    .bg-size{
+        background-image: url("https://picsum.photos/900/400");
+        background-size: cover;
+        background-position: center;
+        color:white;
+        padding:60px;
+    }
+
+    /* 5. Fixed Background (Parallax style) */
+    .bg-fixed{
+        background-image: url("https://picsum.photos/1000/600");
+        background-attachment: fixed;
+        background-size: cover;
+        color:white;
+        padding:80px;
+    }
+
+    /* 6. Gradient Background */
+    .bg-gradient{
+        background: linear-gradient(to right, purple, orange);
+        color:white;
+        padding:40px;
+    }
+
+    h2{
+        margin-top:0;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="bg-color">
+    <h2>Background Color</h2>
+    <p>This section uses background-color property.</p>
+</div>
+
+<div class="bg-image">
+    <h2>Background Image + Repeat</h2>
+    <p>The image repeats across the container.</p>
+</div>
+
+<div class="bg-position">
+    <h2>Background Position</h2>
+    <p>The image is placed at the top-right corner.</p>
+</div>
+
+<div class="bg-size">
+    <h2>Background Size: Cover</h2>
+    <p>The image covers the entire section.</p>
+</div>
+
+<div class="bg-fixed">
+    <h2>Background Attachment: Fixed</h2>
+    <p>The background stays fixed while scrolling.</p>
+</div>
+
+<div class="bg-gradient">
+    <h2>Gradient Background</h2>
+    <p>This uses a CSS linear gradient.</p>
+</div>
+
+</body>
+</html>
